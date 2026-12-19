@@ -1,0 +1,2 @@
+# METROTRANSIT-REGIONAL-URBAN-FLEET-FARE-COLLECTION-SYSTEM-DBMS
+## Project Abstract – MetroTransit  MetroTransit is a MySQL-based Database Management System developed to simplify and improve public transportation management. It provides a centralized platform for storing and managing information about passengers, travel cards, vehicles, bus depots, drivers, routes, schedules, boarding records, and fare .
